@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --hero-footer-bg: #1F2937;
+    --hero-main-txt-size: 48px;
+    --hero-main-txt-color: #F9FaF8;
+    --hero-main-txt-weight: 900;
+    --hero-secondary-text-size: 18px;
+    --hero-secondary-text-color: #E5E7EB;
+    --hero-logo-text-color: #F9FaF8;
+    --hero-logo-text-size: 24px;
+    --cta-btn-bg-color: #3882F6;
+    --info-header-text-size: 36px;
+    --info-header-text-color: #1F2937;
+    --info-header-text-weight: 900;
+    --quote-section-bg-color: #E5E7EB;
+    --qoute-section-text-size: 36px;
+    --qoute-section-text-color: #1F2937;
+    --qoute-section-text-weight: 300;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif
+}
